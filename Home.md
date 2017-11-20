@@ -42,7 +42,10 @@
   - [現在開発中](#javascript:void(0))
 
 <a id="hybrid"></a>
-#### ■ハイブリッドアプリ入門
+#### ■ハイブリッドアプリ
+* cordva
+  - [ここを参考に勉強中](https://qiita.com/hironaito/items/9690c0757dd345cd5917)
+
 
 <a id="performance"></a>
 #### ■フロントエンドハイパフォーマンスチューニングの知識

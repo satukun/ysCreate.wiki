@@ -4,6 +4,7 @@
   * [質と効率を高める制作術](#cheack)
   * [バンドラー](#bundle)
   * [JSフレームワーク](#frame)
+  * [ハイブリットアプリ](#hybrid)
   * [フロントエンドハイパフォーマンスチューニングの知識](#performance)
   * [ポートフォリオの制作](#portfolio)
 
@@ -39,6 +40,9 @@
   - [現在開発中](#javascript:void(0))
 * vue
   - [現在開発中](#javascript:void(0))
+
+<a id="hybrid"></a>
+#### ■ハイブリッドアプリ入門
 
 <a id="performance"></a>
 #### ■フロントエンドハイパフォーマンスチューニングの知識
